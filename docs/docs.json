@@ -14,7 +14,7 @@
   "api": {
     "baseUrl": [
       "http://localhost:4040",
-      "https://placeholder.trycloudflare.com"
+      "https://scope-cos-undergraduate-assessing.trycloudflare.com"
     ],
     "playground": {
       "mode": "show",
