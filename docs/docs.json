@@ -1,0 +1,50 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Librería API",
+  "colors": {
+    "primary": "#0F766E",
+    "light": "#14B8A6",
+    "dark": "#115E59"
+  },
+  "favicon": "/favicon.svg",
+  "openapi": [
+    "openapi.json"
+  ],
+  "api": {
+    "baseUrl": [
+      "http://localhost:4040",
+      "https://placeholder.trycloudflare.com"
+    ],
+    "playground": {
+      "mode": "show",
+      "disableProxy": true
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Inicio",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Guías",
+        "pages": [
+          "models",
+          "errores",
+          "docker"
+        ]
+      },
+      {
+        "group": "API Reference",
+        "pages": [
+          "api-reference/autores/list",
+          "api-reference/libros/list"
+        ]
+      }
+    ]
+  }
+}
