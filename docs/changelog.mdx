@@ -1,0 +1,25 @@
+---
+title: "Changelog"
+description: "Novedades y cambios recientes en la API de Librería"
+icon: "clock-rotate-left"
+---
+
+<Update label="22 de mayo, 2026" tags={["release"]}>
+
+## Nuevas funcionalidades
+
+**Lanzamiento inicial de Librería API.** Ya puedes gestionar tu catálogo de autores y libros con una API REST completa. La relación libro → autor está respaldada por integridad referencial, de modo que no se pueden eliminar autores con libros asociados sin reasignarlos primero.
+
+- CRUD completo para [**Autores**](/api-reference/autores/list) y [**Libros**](/api-reference/libros/list).
+- Validación de ISBN único por libro.
+- Documentación interactiva con Swagger UI en `/api-docs` y especificación OpenAPI en `/api-docs.json`.
+
+**Entorno listo para Docker.** Levanta toda la API y su base de datos con un solo comando. Incluye healthchecks integrados, de manera que la API solo arranca cuando PostgreSQL está disponible. Consulta el [Quickstart](/quickstart) o la [guía de Docker](/docker) para empezar.
+
+**Catálogo estándar de errores.** Todas las respuestas de error siguen una estructura uniforme con un `error.code` predecible, lo que facilita el manejo de errores en clientes. Revisa el [catálogo completo](/errores) para ver los códigos disponibles.
+
+## Actualizaciones
+
+- Se actualizó la URL base de la API en producción para apuntar al nuevo despliegue. La nueva URL ya está disponible en el [playground de la API](/api-reference/autores/list) para probar los endpoints directamente desde la documentación.
+
+</Update>
